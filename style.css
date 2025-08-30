@@ -1,0 +1,151 @@
+    * {
+    	margin: 0;
+    	padding: 0;
+    	box-sizing: border-box;
+		font-size: 30px;
+    }
+
+    body {
+    	font-family: Arial, sans-serif;
+    	background: #444;
+    	color: #fff;
+    }
+
+    .background {
+    	position: fixed;
+    	top: 0;
+    	left: 0;
+    	width: 100vw;
+    	height: 100vh;
+    	background: url('background.png') no-repeat center center/cover;
+    	filter: blur(8px);
+    	z-index: 1;
+    	opacity: 0.2;
+    }
+
+    .card {
+    	width: 100vw;
+    	min-height: 100vh;
+    	padding: 40px;
+    	background: #666;
+    	display: flex;
+    	flex-direction: column;
+    }
+
+    .header {
+    	text-align: center;
+    	margin-bottom: 30px;
+    	display: flex;
+    	justify-content: center;
+    	align-items: center;
+    	gap: 30px;
+    }
+
+    .header img {
+    	width: 150px;
+    	height: 150px;
+    	border-radius: 50%;
+    	border: 4px solid #888;
+    	margin-bottom: 10px;
+    }
+
+    .header h1 {
+    	font-size: 50px;
+    	margin: 5px 0;
+    }
+
+    .header p {
+    	margin: 2px 0;
+    	font-weight: bold;
+    	color: #ddd;
+    	font-size: 30px;
+    }
+
+    /* Two-column layout for info + hobbies */
+    .info-hobbies {
+    	display: flex;
+    	justify-content: space-between;
+    	gap: 40px;
+    	margin-bottom: 30px;
+    }
+
+
+
+    .section h2 {
+    	font-size: 18px;
+    	margin-bottom: 10px;
+    	border-bottom: 2px solid #888;
+    	padding-bottom: 4px;
+    	text-transform: uppercase;
+    }
+
+    .info p,
+    .hobbies p {
+    	margin: 6px 0;
+    }
+
+	.hobbies {
+		display: flex;
+		align-items: center;
+		flex-direction: column;
+	}
+
+    .about {
+    	font-size: 16px;
+    	line-height: 1.6;
+    	margin-bottom: 30px;
+    }
+
+    .contact {
+    	font-size: 16px;
+    	line-height: 1.8;
+    }
+
+    .contact p {
+    	margin: 6px 0;
+    }
+
+    .contact strong {
+    	display: inline-block;
+    	min-width: 180px;
+    }
+
+    .section,
+    .header {
+    	background: rgba(0, 0, 0, 0.3);
+    	/* transparent gray */
+    	border-radius: 12px;
+    	padding: 20px;
+    	margin-bottom: 20px;
+    	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .header {
+    	display: flex;
+    	align-items: center;
+    	gap: 30px;
+    	text-align: left;
+    }
+
+    .info-hobbies {
+    	display: flex;
+    	gap: 20px;
+    }
+
+    .section h2 {
+    	font-size: 50px;
+    	margin-bottom: 10px;
+    	border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    	/* softer border */
+    	padding-bottom: 4px;
+    	text-transform: uppercase;
+		text-align: center;
+    }
+
+	.info {
+		width: 70%;
+	}
+
+	.hobbies {
+		width: 30%;
+	}
